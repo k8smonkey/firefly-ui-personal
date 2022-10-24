@@ -15,7 +15,7 @@ export const TxButton: React.FC<Props> = ({ ns, txID, small = false }) => {
   return (
     <IconButton
       size={small ? 'small' : undefined}
-      sx={{ backgroundColor: FFColors.Purple }}
+      sx={{ backgroundColor: FFColors.Green4 }}
       onClick={(e) => {
         e.stopPropagation();
         navigate(FF_NAV_PATHS.activityTxDetailPath(ns, txID));

@@ -13,7 +13,7 @@ export const LaunchButton: React.FC<Props> = ({ link, noColor = false }) => {
 
   return (
     <IconButton
-      sx={{ backgroundColor: noColor ? undefined : FFColors.Purple }}
+      sx={{ backgroundColor: noColor ? undefined : FFColors.Green4 }}
       onClick={() => navigate(link)}
     >
       <Launch />

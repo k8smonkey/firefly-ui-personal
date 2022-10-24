@@ -15,6 +15,7 @@
     "@types/dagre": "^0.7.47",
     "dagre": "^0.8.5",
     "dayjs": "^1.11.1",
+    "http-proxy-middleware": "^2.0.6",
     "i18next": "^21.6.16",
     "pretty-bytes": "^6.0.0",
     "react": "^17.0.2",
@@ -70,6 +71,5 @@
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-prettier": "^4.0.0",
     "prettier": "^2.6.2"
-  },
-  "proxy": "http://localhost:5000"
+  }
 }

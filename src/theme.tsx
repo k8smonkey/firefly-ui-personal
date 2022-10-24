@@ -8,11 +8,13 @@ export const DEFAULT_PAGE_LIMITS = [5, 10, 25];
 export const DEFAULT_SPACING = 3;
 
 export enum FFColors {
-  Orange = '#ff8a00',
+  Orange = '#ED8B00',
   Pink = '#cc01ab',
   Purple = '#6b00f2',
-  Red = '#e1111e',
-  Yellow = '#ffca00',
+  Red = '#DA291C',
+  Yellow = '#FFCD00',
+  Green4 = '#43B02A',
+  Green7 = '#2C5234',
 }
 
 export const themeOptions: ThemeOptions = {
@@ -20,7 +22,7 @@ export const themeOptions: ThemeOptions = {
     mode: 'dark',
     background: {
       default: '#12171d',
-      paper: '#1e242a',
+      paper: '#1E242A',
     },
     primary: {
       main: '#FFFFFF',
@@ -33,7 +35,7 @@ export const themeOptions: ThemeOptions = {
       main: FFColors.Pink,
     },
     success: {
-      main: FFColors.Purple,
+      main: FFColors.Green4,
     },
     warning: {
       main: FFColors.Yellow,
@@ -42,7 +44,7 @@ export const themeOptions: ThemeOptions = {
       main: FFColors.Red,
     },
     text: {
-      primary: '#FFFFFF',
+      primary: '#86BC25',
       secondary: '#9BA7B0',
       disabled: '#51565a',
     },

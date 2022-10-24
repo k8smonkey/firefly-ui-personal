@@ -48,7 +48,7 @@ export const MsgStateColorMap = {
   [MessageStatus.READY]: FFColors.Pink,
   [MessageStatus.SENT]: FFColors.Yellow,
   [MessageStatus.PENDING]: FFColors.Orange,
-  [MessageStatus.CONFIRMED]: FFColors.Purple,
+  [MessageStatus.CONFIRMED]: FFColors.Green7,
   [MessageStatus.REJECTED]: FFColors.Red,
 };
 
